@@ -78,10 +78,5 @@ Condução de pesquisas em Ciência de Dados voltadas ao tratamento e à anális
 ## 📊 Atividade no GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=antonollo&show_icons=true&hide_border=true&rank_icon=github&locale=pt-br&bg_color=14090C&title_color=E63946&icon_color=E63946&text_color=F1D6D9&ring_color=E63946" alt="Estatísticas do GitHub" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=antonollo&layout=compact&langs_count=6&hide_border=true&locale=pt-br&bg_color=14090C&title_color=E63946&text_color=F1D6D9" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=antonollo&bg_color=14090C&color=F1D6D9&title_color=E63946&line=E63946&point=FF8A8A&area=true&area_color=9B1D2C&hide_border=true&radius=12&custom_title=Contribui%C3%A7%C3%B5es%20no%20%C3%BAltimo%20ano" alt="Gráfico de contribuições" />
 </p>
